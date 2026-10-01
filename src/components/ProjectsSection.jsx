@@ -1,8 +1,18 @@
 import { ArrowRight, ExternalLink, Github } from "lucide-react";
 
 const projects = [
-  {
+    {
     id: 1,
+    title: "Fantasy Football Ai",
+    description:
+      "An AI-powered Fantasy Football player points predictor.",
+    image: "",
+    tags: ["Python", "Pytorch", "React", "FastAPI"],
+    demoUrl: "",
+    githubUrl: "https://github.com/StefanBuc/fantasy-football-ai",
+  },
+  {
+    id: 2,
     title: "Vacation Planner",
     description:
       "An AI-powered vacation planning app",
@@ -10,16 +20,6 @@ const projects = [
     tags: ["Python", "FastAPI", "React", "TailwindCSS"],
     demoUrl: "",
     githubUrl: "https://github.com/StefanBuc/Vacation-Planner",
-  },
-  {
-    id: 2,
-    title: "Jarvis Ai",
-    description:
-      "This is an AI-powered personal assistant similar to the one from Iron Man.",
-    image: "/projects/Jarvis.png",
-    tags: ["Python", "Pytorch"],
-    demoUrl: "",
-    githubUrl: "https://github.com/StefanBuc/jarvis-project",
   },
   {
     id: 3,
