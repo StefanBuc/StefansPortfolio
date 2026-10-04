@@ -6,7 +6,7 @@ const projects = [
     title: "Fantasy Football Ai",
     description:
       "An AI-powered Fantasy Football player points predictor.",
-    image: "",
+    image: "/projects/fantasyfootballai.png",
     tags: ["Python", "Pytorch", "React", "FastAPI"],
     demoUrl: "",
     githubUrl: "https://github.com/StefanBuc/fantasy-football-ai",
